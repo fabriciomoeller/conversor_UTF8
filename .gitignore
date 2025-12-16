@@ -1,0 +1,19 @@
+# Rust
+target/
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+
+# Go and Rust
+# Binaries (ignore built binaries)
+converter
+converter_go_v2
+converter_rust
+
+# OS & Editor
+.DS_Store
+.vscode/
+.idea/
+*.log

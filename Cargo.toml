@@ -1,0 +1,13 @@
+[package]
+name = "converter_para_utf8"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "converter_rust"
+path = "converter_para_utf8.rs"
+
+[dependencies]
+encoding_rs = "0.8"
+walkdir = "2.3"
+num_cpus = "1.15"
